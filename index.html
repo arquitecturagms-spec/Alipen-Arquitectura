@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alipen | Arquitectura & Taller IA</title>
-  <meta name="description" content="Portafolio de arquitectura enfocado en la materialidad, el detalle constructivo y la integración programática en el paisaje chileno.">
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
@@ -22,274 +21,251 @@
       --radius-md: 12px;
       --transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html {
-      scroll-behavior: smooth;
-      background-color: var(--bg-main);
-      color: var(--text-primary);
-      font-family: 'Outfit', sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-
+    html { scroll-behavior: smooth; background-color: var(--bg-main); color: var(--text-primary); font-family: 'Outfit', sans-serif; }
     body { line-height: 1.6; overflow-x: hidden; }
-
     h1, h2, h3, .brand { font-family: 'Syne', sans-serif; letter-spacing: -0.02em; }
-
     a { color: inherit; text-decoration: none; }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(12, 12, 14, 0.88);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .nav-container {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 1.1rem 2rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
+    header { position: sticky; top: 0; z-index: 100; background: rgba(12, 12, 14, 0.88); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-subtle); }
+    .nav-container { max-width: 1320px; margin: 0 auto; padding: 1.1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
     .brand { font-size: 1.35rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
-
     nav ul { display: flex; gap: 2rem; list-style: none; font-size: 0.92rem; color: var(--text-secondary); }
-    nav a { transition: color var(--transition); }
     nav a:hover { color: var(--text-primary); }
-
     .container { max-width: 1320px; margin: 0 auto; padding: 0 2rem; }
-
     section { padding: 5.5rem 0; border-bottom: 1px solid var(--border-subtle); }
-
-    .section-tag {
-      display: inline-block;
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--text-muted);
-      margin-bottom: 0.75rem;
-    }
-
+    .section-tag { display: inline-block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--text-muted); margin-bottom: 0.75rem; }
     .section-header { max-width: 680px; margin-bottom: 3.5rem; }
     .section-header h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 700; margin-bottom: 0.85rem; line-height: 1.15; }
     .section-header p { color: var(--text-secondary); font-size: 1.05rem; font-weight: 300; }
-
     .hero { padding: 7rem 0 6rem; }
     .hero h1 { font-size: clamp(2.4rem, 5.2vw, 4.4rem); font-weight: 800; line-height: 1.08; max-width: 920px; margin-bottom: 1.5rem; }
     .hero p { font-size: clamp(1.05rem, 1.5vw, 1.25rem); color: var(--text-secondary); max-width: 640px; font-weight: 300; margin-bottom: 2.5rem; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.6rem;
-      padding: 0.85rem 1.75rem;
-      border-radius: var(--radius-sm);
-      font-size: 0.92rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all var(--transition);
-      border: 1px solid transparent;
-    }
-
+    .btn { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.85rem 1.75rem; border-radius: var(--radius-sm); font-size: 0.92rem; font-weight: 500; cursor: pointer; transition: all var(--transition); border: 1px solid transparent; }
     .btn-primary { background: var(--text-primary); color: var(--bg-main); }
     .btn-primary:hover { background: #ffffff; transform: translateY(-2px); }
     .btn-outline { background: transparent; border-color: var(--border-hover); color: var(--text-primary); }
     .btn-outline:hover { background: var(--bg-elevated); border-color: var(--text-primary); }
-
     .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
     @media (max-width: 1024px) { .portfolio-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 640px) {
-      .portfolio-grid { grid-template-columns: 1fr; }
-      .nav-container { flex-direction: column; gap: 0.75rem; }
-      nav ul { gap: 1.25rem; }
-    }
-
-    .portfolio-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      transition: transform var(--transition), border-color var(--transition);
-      display: flex;
-      flex-direction: column;
-    }
-
+    @media (max-width: 640px) { .portfolio-grid { grid-template-columns: 1fr; } .nav-container { flex-direction: column; gap: 0.75rem; } nav ul { gap: 1.25rem; } }
+    .portfolio-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden; transition: transform var(--transition), border-color var(--transition); display: flex; flex-direction: column; }
     .portfolio-card:hover { transform: translateY(-4px); border-color: var(--border-hover); }
-
-    .portfolio-media {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      overflow: hidden;
-      background: var(--bg-elevated);
-      cursor: zoom-in;
-    }
-
-    .portfolio-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.6s ease;
-    }
-
+    .portfolio-media { position: relative; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; background: var(--bg-elevated); cursor: zoom-in; }
+    .portfolio-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s ease; }
     .portfolio-card:hover .portfolio-media img { transform: scale(1.04); }
-
-    .portfolio-num {
-      position: absolute;
-      top: 0.85rem;
-      left: 0.85rem;
-      background: rgba(12, 12, 14, 0.75);
-      backdrop-filter: blur(6px);
-      padding: 0.2rem 0.6rem;
-      border-radius: 4px;
-      font-size: 0.75rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .portfolio-zoom-badge {
-      position: absolute;
-      bottom: 0.85rem;
-      right: 0.85rem;
-      background: rgba(12, 12, 14, 0.85);
-      color: var(--text-primary);
-      font-size: 0.75rem;
-      padding: 0.3rem 0.7rem;
-      border-radius: 4px;
-      opacity: 0;
-      transition: opacity var(--transition);
-      border: 1px solid var(--border-subtle);
-    }
-
+    .portfolio-num { position: absolute; top: 0.85rem; left: 0.85rem; background: rgba(12, 12, 14, 0.75); backdrop-filter: blur(6px); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; color: var(--text-secondary); border: 1px solid var(--border-subtle); }
+    .portfolio-zoom-badge { position: absolute; bottom: 0.85rem; right: 0.85rem; background: rgba(12, 12, 14, 0.85); color: var(--text-primary); font-size: 0.75rem; padding: 0.3rem 0.7rem; border-radius: 4px; opacity: 0; transition: opacity var(--transition); border: 1px solid var(--border-subtle); }
     .portfolio-card:hover .portfolio-zoom-badge { opacity: 1; }
-
     .portfolio-body { padding: 1.4rem; display: flex; flex-direction: column; flex-grow: 1; }
     .portfolio-meta { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 0.4rem; }
     .portfolio-body h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-primary); }
     .portfolio-body p { font-size: 0.9rem; color: var(--text-secondary); font-weight: 300; }
-
-    .carousel-wrapper {
-      position: relative;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      overflow: hidden;
-    }
-
-    .carousel-stage {
-      position: relative;
-      width: 100%;
-      height: clamp(320px, 55vh, 620px);
-      background: #08080a;
-      cursor: zoom-in;
-    }
-
-    .carousel-slide {
-      position: absolute;
-      inset: 0;
-      opacity: 0;
-      transition: opacity 0.6s ease;
-      pointer-events: none;
-    }
-
+    .carousel-wrapper { position: relative; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden; }
+    .carousel-stage { position: relative; width: 100%; height: clamp(320px, 55vh, 620px); background: #08080a; cursor: zoom-in; }
+    .carousel-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 0.6s ease; pointer-events: none; }
     .carousel-slide.active { opacity: 1; pointer-events: auto; }
     .carousel-slide img { width: 100%; height: 100%; object-fit: contain; display: block; }
-
-    .carousel-btn {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      z-index: 10;
-      background: rgba(12, 12, 14, 0.75);
-      color: var(--text-primary);
-      border: 1px solid var(--border-hover);
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      font-size: 1.25rem;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: background var(--transition);
-    }
-
+    .carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); z-index: 10; background: rgba(12, 12, 14, 0.75); color: var(--text-primary); border: 1px solid var(--border-hover); width: 44px; height: 44px; border-radius: 50%; font-size: 1.25rem; cursor: pointer; display: flex; align-items: center; justify-content: center; }
     .carousel-btn:hover { background: var(--text-primary); color: var(--bg-main); }
     .carousel-btn--prev { left: 1.25rem; }
     .carousel-btn--next { right: 1.25rem; }
-
-    .carousel-footer {
-      padding: 1rem 1.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-      border-top: 1px solid var(--border-subtle);
-      background: var(--bg-card);
-    }
-
+    .carousel-footer { padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; border-top: 1px solid var(--border-subtle); background: var(--bg-card); }
     .carousel-info span { font-size: 0.85rem; color: var(--text-secondary); }
     .carousel-dots { display: flex; gap: 0.45rem; flex-wrap: wrap; }
-
-    .carousel-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--text-muted);
-      border: none;
-      cursor: pointer;
-      opacity: 0.4;
-      transition: all var(--transition);
-    }
-
+    .carousel-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--text-muted); border: none; cursor: pointer; opacity: 0.4; }
     .carousel-dot.active { opacity: 1; background: var(--text-primary); transform: scale(1.25); }
-
     .pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
     @media (max-width: 820px) { .pillars-grid { grid-template-columns: 1fr; } }
-
-    .pillar-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 2rem;
-    }
-
+    .pillar-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 2rem; }
     .pillar-card h3 { font-size: 1.25rem; margin-bottom: 0.75rem; }
     .pillar-card p { color: var(--text-secondary); font-size: 0.95rem; font-weight: 300; }
-
-    .contact-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 3.5rem 2rem;
-      text-align: center;
-      max-width: 760px;
-      margin: 0 auto;
-    }
-
+    .contact-box { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 3.5rem 2rem; text-align: center; max-width: 760px; margin: 0 auto; }
     .contact-box h2 { font-size: clamp(1.75rem, 3vw, 2.3rem); margin-bottom: 1rem; }
     .contact-box p { color: var(--text-secondary); margin-bottom: 2rem; font-weight: 300; }
-    .contact-direct { display: block; margin-top: 1.25rem; font-size: 0.95rem; color: var(--text-muted); transition: color var(--transition); }
+    .contact-direct { display: block; margin-top: 1.25rem; font-size: 0.95rem; color: var(--text-muted); }
     .contact-direct:hover { color: var(--text-primary); }
-
     footer { padding: 2.5rem 2rem; text-align: center; font-size: 0.85rem; color: var(--text-muted); }
     footer .locations { margin-top: 0.4rem; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.75rem; }
-
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 1000;
-      background: rgba(8, 8, 10, 0.96);
-      display: none;
-      flex-direction: column;
-      justify-content: space-between;
+    .lightbox { position: fixed; inset: 0; z-index: 1000; background: rgba(8, 8, 10, 0.96); display: none; flex-direction: column; justify-content: space-between; padding: 1.5rem; }
+    .lightbox.open { display: flex; }
+    .lightbox-top { display: flex; justify-content: space-between; align-items: center; z-index: 10; }
+    .lightbox-controls { display: flex; align-items: center; gap: 0.5rem; background: var(--bg-elevated); padding: 0.35rem 0.75rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); }
+    .lightbox-controls button { background: none; border: none; color: var(--text-primary); font-size: 1.1rem; cursor: pointer; padding: 0.2rem 0.5rem; }
+    .lightbox-close { background: var(--bg-elevated); border: 1px solid var(--border-subtle); color: var(--text-primary); width: 40px; height: 40px; border-radius: 50%; font-size: 1.2rem; cursor: pointer; }
+    .lightbox-viewport { flex-grow: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; cursor: grab; }
+    .lightbox-viewport img { max-width: 90vw; max-height: 75vh; object-fit: contain; transition: transform 0.15s ease-out; user-select: none; }
+    .lightbox-caption { text-align: center; z-index: 10; }
+    .lightbox-caption h4 { font-size: 1.1rem; margin-bottom: 0.2rem; }
+    .lightbox-caption p { font-size: 0.85rem; color: var(--text-secondary); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">Alipen</a>
+      <nav>
+        <ul>
+          <li><a href="#portafolio">Obras</a></li>
+          <li><a href="#taller">Laboratorio</a></li>
+          <li><a href="#enfoque">Enfoque</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="section-tag">Estudio de Arquitectura · Chile</span>
+        <h1>Diseño espacial, estructura y visualización generativa.</h1>
+        <p>Desarrollo de proyectos residenciales, comerciales e industriales junto a un taller de exploración digital aplicada al diseño.</p>
+        <div class="hero-actions">
+          <a href="#portafolio" class="btn btn-primary">Explorar Obras</a>
+          <a href="#taller" class="btn btn-outline">Ver Laboratorio</a>
+        </div>
+      </div>
+    </section>
+    <section id="portafolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Selección de Proyectos</span>
+          <h2>Obras y Expedientes</h2>
+          <p>Haz clic sobre cada tarjeta para abrir el visor de alta resolución con control de acercamiento.</p>
+        </div>
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+      </div>
+    </section>
+    <section id="taller">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Exploración Gráfica</span>
+          <h2>Taller de Visualización</h2>
+          <p>Muestra de estudios volumétricos, materialidad y atmósferas generadas en nuestro flujo digital.</p>
+        </div>
+        <div class="carousel-wrapper">
+          <div class="carousel-stage" id="carouselStage">
+            <button type="button" class="carousel-btn carousel-btn--prev" id="prevSlide" aria-label="Anterior">‹</button>
+            <button type="button" class="carousel-btn carousel-btn--next" id="nextSlide" aria-label="Siguiente">›</button>
+          </div>
+          <div class="carousel-footer">
+            <div class="carousel-info"><span id="carouselCounter">Estudio 1 de 13</span></div>
+            <div class="carousel-dots" id="carouselDots"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="enfoque">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Criterios de Trabajo</span>
+          <h2>Práctica Arquitectónica</h2>
+        </div>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <h3>Materialidad</h3>
+            <p>Selección honesta de madera, hormigón y acero adaptada al clima, las solicitaciones estructurales y la geografía local.</p>
+          </article>
+          <article class="pillar-card">
+            <h3>Rigor Técnico</h3>
+            <p>Planimetría precisa, tramitación municipal, regularizaciones y seguimiento constructivo en terreno.</p>
+          </article>
+          <article class="pillar-card">
+            <h3>Eficiencia</h3>
+            <p>Control solar, ventilación pasiva y soluciones constructivas pensadas para perdurar en el tiempo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="contacto">
+      <div class="container">
+        <div class="contact-box">
+          <span class="section-tag">Contacto Directo</span>
+          <h2>Conversemos sobre tu proyecto</h2>
+          <p>Consultas por diseño arquitectónico, regularizaciones, expedientes municipales o visualización 3D.</p>
+          <a href="mailto:gonzalo@alipen.cl?subject=Consulta%20desde%20Alipen.cl" class="btn btn-primary">Escribir correo</a>
+          <a href="mailto:gonzalo@alipen.cl" class="contact-direct">gonzalo@alipen.cl</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Alipen Arquitectura. Todos los derechos reservados.</p>
+    <p class="locations">Viña del Mar · Santiago · Valparaíso</p>
+  </footer>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-top">
+      <div class="lightbox-controls">
+        <button type="button" id="zoomOut" aria-label="Alejar">−</button>
+        <span id="zoomLabel">100%</span>
+        <button type="button" id="zoomIn" aria-label="Acercar">+</button>
+        <button type="button" id="zoomReset" aria-label="Restablecer">⟲</button>
+      </div>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="lightbox-viewport" id="lightboxViewport">
+      <img id="lightboxImg" src="" alt="">
+    </div>
+    <div class="lightbox-caption">
+      <h4 id="lightboxTitle"></h4>
+      <p id="lightboxDesc"></p>
+    </div>
+  </div>
+  <script>
+    const OBRAS = [
+      { id: 1, img: './proyecto1.jpg', titulo: 'Casa Los Pinos', meta: 'Reñaca, Viña del Mar · Madera · 220 m²', desc: 'Estructura residencial en madera con dobles alturas y diseño bioclimático.' },
+      { id: 2, img: './proyecto2.jpg', titulo: 'Quincho Madera', meta: 'Las Condes · Acero y Revestimientos · 90 m²', desc: 'Estructura liviana abierta al jardín.' },
+      { id: 3, img: './proyecto3.jpg', titulo: 'Piloto Plaza Egaña', meta: 'La Reina, Santiago · Perfiles Galvanizados · 120 m²', desc: 'Habilitación interior y terminaciones.' },
+      { id: 4, img: './proyecto4.jpg', titulo: 'Cocina & Mobiliario', meta: 'Reñaca · Madera y Granito · 260 m²', desc: 'Diseño de mobiliario a medida.' },
+      { id: 5, img: './proyecto5.jpg', titulo: 'Cooperativa Lautaro Rosas', meta: 'Cerro Alegre · Hormigón y Madera · 220 m²', desc: 'Intervención urbana de media densidad en diálogo con la trama histórica.' },
+      { id: 6, img: './proyecto6.jpg', titulo: 'Mutual Seguridad CCHC', meta: 'La Florida · Quadroline y Ladrillo · 1350 m²', desc: 'Renovación de fachada y revestimientos institucionales.' },
+      { id: 7, img: './proyecto7.jpg', titulo: 'Restauración Cubierta', meta: 'La Florida · Membrana Elastomérica · 1450 m²', desc: 'Impermeabilización y mejora térmica.' },
+      { id: 8, img: './proyecto8.jpg', titulo: 'Gestión D.O.M Recreo', meta: 'Viña del Mar · Hormigón · 210 m²', desc: 'Planimetría y tramitación municipal aprobada.' },
+      { id: 9, img: './proyecto9.jpg', titulo: 'Centro ESTEC', meta: 'Agua Santa, Viña · Estructura Acero · 1610 m²', desc: 'Centro de bodegaje y operación logística.' },
+      { id: 10, img: './proyecto10.jpg', titulo: 'Logística RHONA', meta: 'Agua Santa · Acero · 1880 m²', desc: 'Nave central industrial y normativa técnica.' },
+      { id: 11, img: './proyecto11.jpg', titulo: 'Biblioteca Colegio Alemán', meta: 'El Salto, Viña · Madera · 820 m²', desc: 'Remodelación acústica y espacial interior.' },
+      { id: 12, img: './proyecto12.jpg', titulo: 'Restauración Plan Valparaíso', meta: 'Av. Brasil, Valparaíso · Perfiles Galvanizados · 630 m²', desc: 'Recuperación estructural en zona patrimonial.' }
+    ];
+    const TALLER_IMGS = ['./a.jpg', './a1.jpg', './a2.jpg', './b.jpg', './b1.jpg', './c.jpg', './c1.jpg', './e.jpg', './e1.jpg', './f.jpg', './f1.jpg', './g.jpg', './g1.jpg'];
+    const grid = document.getElementById('portfolioGrid');
+    OBRAS.forEach(obra => {
+      const card = document.createElement('article');
+      card.className = 'portfolio-card';
+      card.innerHTML = `<div class="portfolio-media"><span class="portfolio-num">${String(obra.id).padStart(2, '0')}</span><img src="${obra.img}" alt="${obra.titulo}" loading="lazy"><span class="portfolio-zoom-badge">Ampliar</span></div><div class="portfolio-body"><span class="portfolio-meta">${obra.meta}</span><h3>${obra.titulo}</h3><p>${obra.desc}</p></div>`;
+      card.querySelector('.portfolio-media').addEventListener('click', () => abrirLightbox(obra.img, obra.titulo, `${obra.meta} — ${obra.desc}`));
+      grid.appendChild(card);
+    });
+    const stage = document.getElementById('carouselStage');
+    const dotsWrap = document.getElementById('carouselDots');
+    const counter = document.getElementById('carouselCounter');
+    let slideActual = 0;
+    TALLER_IMGS.forEach((src, i) => {
+      const slide = document.createElement('div');
+      slide.className = 'carousel-slide' + (i === 0 ? ' active' : '');
+      slide.innerHTML = `<img src="${src}" alt="Estudio visual ${i + 1}" loading="lazy">`;
+      slide.addEventListener('click', () => abrirLightbox(src, `Estudio Visual #${i + 1}`, 'Exploración de forma y materialidad — Taller Alipen'));
+      stage.appendChild(slide);
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+      dot.setAttribute('aria-label', `Imagen ${i + 1}`);
+      dot.addEventListener('click', () => irASlide(i));
+      dotsWrap.appendChild(dot);
+    });
+    const slides = stage.querySelectorAll('.carousel-slide');
+    const dots = dotsWrap.querySelectorAll('.carousel-dot');
+    function irASlide(index) {
+      slides[slideActual].classList.remove('active');
+      dots[slideActual].classList.remove('active');
+      slideActual = (index + slides.length) % slides.length;
+      slides[slideActual].classList.add('active');
+      dots[slideActual].classList.add('active');
+      counter.textContent = `Estudio ${slideActual + 1} de ${slides.length}`;
+    }
+    document.getElementById('prevSlide').addEventListener('click', e => { e.stopPropagation(); irASlide(slideActual - 1); });
+    document.getElementById('nextSlide').addEventListener('click', e => { e.stopPropagation(); irASlide(slideActual + 1); });
+    setInterval(() => irASlide(slideActual + 1), 5000);
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightboxImg');
+    const lbTitle = document.getElementById('lightboxTitle');
+    const lbDesc = document.getElementById('lightboxDesc');

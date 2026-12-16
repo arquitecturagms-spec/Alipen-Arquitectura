@@ -322,3 +322,33 @@
       container.addEventListener('touchstart', (e) => { dragging = true; updateSlider(e.touches[0].clientX); }, { passive: true });
       window.addEventListener('touchmove', (e) => { if (dragging) updateSlider(e.touches[0].clientX); }, { passive: true });
       window.addEventListener('touchend', () => { dragging = false; });
+      const tabs = card.querySelectorAll('.case-tab[data-img]');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+          afterImg.src = tab.dataset.img;
+        });
+      });
+
+      stack.appendChild(card);
+    });
+
+    const fileInput = document.getElementById('fileInput');
+    const uploadPreview = document.getElementById('uploadPreview');
+    const uploadText = document.getElementById('uploadText');
+
+    fileInput.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      uploadText.textContent = `Archivo seleccionado: ${file.name}`;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        uploadPreview.src = ev.target.result;
+        uploadPreview.style.display = 'block';
+      };
+      reader.readAsDataURL(file);
+    });
+  </script>
+</body>
+</html>

@@ -74,7 +74,7 @@
     .ba-label--before { left: 1rem; color: var(--text-secondary); }
     .ba-label--after { right: 1rem; color: var(--text-primary); }
 
-    /* —— Cuadro Cotización 24h / 30 USD —— */
+    /* —— Cuadro Cotización 24h / 32 USD —— */
     .quote-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 3rem; align-items: start; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 3rem; }
     @media (max-width: 900px) { .quote-grid { grid-template-columns: 1fr; padding: 2rem 1.5rem; } }
     .price-pill { display: inline-flex; align-items: baseline; gap: 0.5rem; background: var(--bg-elevated); border: 1px solid var(--border-hover); padding: 0.6rem 1.1rem; border-radius: var(--radius-sm); margin-bottom: 1.5rem; }
@@ -127,7 +127,7 @@
         <p>Desarrollamos propuestas arquitectónicas implantadas directamente sobre la realidad topográfica y espacial de tu propiedad antes de construir.</p>
         <div class="hero-actions">
           <a href="#proyectos" class="btn btn-primary">Ver Transformaciones</a>
-          <a href="#cotizar" class="btn btn-outline">Cotizar Render en 24h · 30 USD</a>
+          <a href="#cotizar" class="btn btn-outline">Cotizar Render en 24h · 32 USD</a>
         </div>
       </div>
     </section>
@@ -150,7 +150,7 @@
             <span class="section-tag">Servicio Expreso Online</span>
             <h2 style="font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 1rem; line-height: 1.15;">Visualiza tu proyecto en tu propio terreno</h2>
             <div class="price-pill">
-              <strong>30 USD</strong>
+              <strong>32 USD</strong>
               <span>/ Entrega en 24 horas</span>
             </div>
             <p style="color: var(--text-secondary); font-weight: 300;">Envíanos una fotografía del terreno, fachada o espacio interior que deseas intervenir y prepararemos una propuesta visual realista adaptada a tu encuadre.</p>
@@ -162,9 +162,9 @@
           </div>
 
           <form class="quote-form" action="https://formsubmit.co" method="POST" enctype="multipart/form-data">
-            <input type="hidden" name="_subject" value="Nuevo encargo Render 24h (30 USD) - Alipen.cl">
+            <input type="hidden" name="_subject" value="Nuevo encargo Render 24h (32 USD) - Alipen.cl">
             <input type="hidden" name="_captcha" value="false">
-
+<input type="hidden" name="_next" value="https://www.paypal.com/ncp/payment/8GT324YCLX934">
             <div class="form-group">
               <label for="fileInput">1. Fotografía del terreno o espacio a reformar *</label>
               <div class="upload-box">
@@ -199,7 +199,7 @@
               <textarea id="projectDesc" name="Descripcion" rows="3" class="form-control" placeholder="Ej. Casa de un piso en madera y hormigón visto mirando hacia la pendiente, estilo contemporáneo..." required></textarea>
             </div>
 
-            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Enviar terreno y solicitar render (30 USD)</button>
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Enviar terreno y solicitar render (32 USD)</button>
           </form>
         </div>
       </div>
